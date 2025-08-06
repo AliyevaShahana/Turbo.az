@@ -4,6 +4,10 @@
     "tailwindcss": "^4.1.11"
   },
   "scripts": {
-    "css": "npx @tailwindcss/cli -i ./src/input.css -o ./src/output.css --watch"
+    "dev": "concurrently \"npx tailwindcss -i ./src/input.css -o ./src/output.css --watch\" \"browser-sync start --server --files './*.html, ./src/output.css'\""
+  },
+  "devDependencies": {
+    "browser-sync": "^3.0.4",
+    "concurrently": "^9.2.0"
   }
 }

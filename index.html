@@ -4,13 +4,117 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
     <link rel="stylesheet" href="./src/output.css" />
+    <script defer src="js/data.js"></script>
+    <script defer src="js/index.js"></script>
+    <style>
+
+    .custom-options::-webkit-scrollbar {
+      width: 6px;
+    }
+
+    .custom-options::-webkit-scrollbar-thumb {
+      background-color: rgba(0, 0, 0, 0.2);
+      border-radius: 3px;
+    }
+    </style>
   </head>
 
-  <body class="bg-red-400">
-    <div class=""></div>
+  <body style="font-family: Arial, Helvetica, sans-serif">
+    <header class="w-full">
+      <div class="flex justify-between px-35 py-2 text-[#8d94ad]">
+        <ul class="flex justify-between gap-5">
+          <li class="hover:text-[#CA1016] cursor-pointer">Tap.az</li>
+          <li class="hover:text-[#CA1016] cursor-pointer">Bina.az</li>
+          <li class="hover:text-[#CA1016] cursor-pointer">Boss.az</li>
+        </ul>
+        <ul class="flex justify-between gap-5">
+          <li class="cursor-pointer text-black">
+            Dəstək: <span class="hover:text-[#CA1016]">(012) 526-47-47</span>
+          </li>
+          <li class="hover:text-[#CA1016] cursor-pointer">Yardim</li>
+          <li class="hover:text-[#CA1016] cursor-pointer">RU</li>
+          <li class="hover:text-[#CA1016] cursor-pointer">
+           <a href="favs.html"> <i class="fa-solid fa-heart"></i> Seçilmişlər</a>
+          </li>
+          <li class="hover:text-[#CA1016] cursor-pointer">
+            <i class="fa-solid fa-user"></i>Giriş
+          </li>
+        </ul>
+      </div>
+    </header>
+    <header class="bg-[#CA1016]">
+      <div class="flex justify-between items-center px-35 py-3 text-[#fff]">
+        <ul class="flex justify-between gap-7">
+          <li class="uppercase font-bold text-lg"><a href="">turbo.az</a></li>
+          <li class="hover:opacity-60">Bütün elanlar</li>
+          <li class="hover:opacity-60">Dilerler</li>
+          <li class="hover:opacity-60">Avtokataloq</li>
+          <li class="hover:opacity-60">Moto</li>
+          <li class="hover:opacity-60">Ehtiyat hissələr və aksesuarlar</li>
+          <li class="hover:opacity-60">İcarə</li>
+        </ul>
+        <button class="bg-[#85C01F] p-2 rounded-lg">
+          <i class="fa-solid fa-circle-plus" style="color: #ffffff"></i>
+          <span>Yeni elan</span>
+        </button>
+      </div>
+    </header>
 
-    <script src="js/data.js"></script>
-    <script src="js/index.js"></script>
+    <section class="bg-[#EBEDF3] px-35">
+      <div class="p-5 flex gap-10">
+        <div class="custom-select" data-placeholder="Marka" data-label="Marka">
+          <select id="brandSel"  name="brand" class="real-select hidden"></select>
+
+          <div class="relative w-64">
+            <input onchange="selecetBrand()" placeholder="Marka" autocomplete="off" class="custom-selected bg-gray-100 px-4 py-2 h-[50px] border border-gray-300 rounded-md cursor-pointer outline-0 focus:border-gray-400"> </input>
+            <div  class="marka hidden absolute top-1 left-3 text-sm text-[#8d94ad]">Model</div>
+            <div  class="markaAdi hidden absolute top-5 left-3">Acura</div>
+            <svg class="openSelIcon  transition-all absolute right-8 top-1/2 transform -translate-y-1/2 w-6 h-6 text-gray-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+            </svg>
+            <div id="brandSelCustom"  class="custom-options hidden absolute top-[60px] left-0 right-[30px] bg-white border border-gray-300 rounded-md shadow-md max-h-60 overflow-y-auto  z-10"></div>
+          </div>
+        </div>
+        <div class="custom-select" data-placeholder="Model" data-label="Model">
+          <select id="modelSel"  name="brand" class="real-select hidden" disabled>
+            <!-- <option value="">Sıfırla</option>
+            <option value="Abarth">Abarth</option>
+            <option value="Acura">Acura</option>
+            <option value="Alfa Romeo">Alfa Romeo</option>
+            <option value="AODES">AODES</option> -->
+          </select>
+
+          <div class="relative w-64">
+            <input onchange="selecetModel()"  placeholder="Marka" autocomplete="off" disabled class="custom-selected opacity-50 pointer-events-none bg-gray-100 px-4 py-2 h-[50px] border border-gray-300 rounded-md cursor-pointer outline-0 focus:border-gray-400"> </input>
+            <div  class="marka hidden absolute top-1 left-3 text-sm text-[#8d94ad]">Marka</div>
+            <div  class="markaAdi hidden absolute top-5 left-3">Acura</div>
+            <svg class="openSelIcon  transition-all absolute right-8 top-1/2 transform -translate-y-1/2 w-6 h-6 text-gray-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+            </svg>
+            <div id="modelSelCustom"  class="custom-options hidden absolute top-[60px] left-0 right-[30px] bg-white border border-gray-300 rounded-md shadow-md max-h-60 overflow-y-auto  z-10">
+              <!-- <div  class="optionItems px-4 py-2 hover:bg-gray-100 cursor-pointer" data-value="Sıfırla"><i class="text-[crimson] fa-solid fa-xmark "></i>Sıfırla</div>
+              <div  class="optionItems px-4 py-2 hover:bg-gray-100 cursor-pointer" data-value="Alfa Romeo">Alfa Romeo</div>
+              <div   class="optionItems px-4 py-2 hover:bg-gray-100 cursor-pointer" data-value="Acura">Acura</div>
+              <div   class="optionItems px-4 py-2 hover:bg-gray-100 cursor-pointer" data-value="AODES">AODES</div> -->
+            </div>
+          </div>
+        </div>
+        
+      </div>
+    </section>
+
+    <section class="px-35 py-10">
+      <div class="cards flex flex-wrap gap-5">
+      
+      </div>
+    </section>
   </body>
 </html>

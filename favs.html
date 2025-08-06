@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="./src/output.css" />
+    <script defer src="js/data.js"></script>
+    <script defer src="js/favs.js"></script>
+    <style>
+
+    .custom-options::-webkit-scrollbar {
+      width: 6px;
+    }
+
+    .custom-options::-webkit-scrollbar-thumb {
+      background-color: rgba(0, 0, 0, 0.2);
+      border-radius: 3px;
+    }
+    </style>
+  </head>
+
+  <body style="font-family: Arial, Helvetica, sans-serif">
+    <header class="w-full">
+      <div class="flex justify-between px-35 py-2 text-[#8d94ad]">
+        <ul class="flex justify-between gap-5">
+          <li class="hover:text-[#CA1016] cursor-pointer">Tap.az</li>
+          <li class="hover:text-[#CA1016] cursor-pointer">Bina.az</li>
+          <li class="hover:text-[#CA1016] cursor-pointer">Boss.az</li>
+        </ul>
+        <ul class="flex justify-between gap-5">
+          <li class="cursor-pointer text-black">
+            Dəstək: <span class="hover:text-[#CA1016]">(012) 526-47-47</span>
+          </li>
+          <li class="hover:text-[#CA1016] cursor-pointer">Yardim</li>
+          <li class="hover:text-[#CA1016] cursor-pointer">RU</li>
+          <li class="hover:text-[#CA1016] cursor-pointer">
+           <a href="favs.html"> <i class="fa-solid fa-heart"></i> Seçilmişlər</a>
+          </li>
+          <li class="hover:text-[#CA1016] cursor-pointer">
+            <i class="fa-solid fa-user"></i>Giriş
+          </li>
+        </ul>
+      </div>
+    </header>
+    <header class="bg-[#CA1016]">
+      <div class="flex justify-between items-center px-35 py-3 text-[#fff]">
+        <ul class="flex justify-between gap-7">
+          <li class="uppercase font-bold text-lg"><a href="index.html">turbo.az</a></li>
+          <li class="hover:opacity-60">Bütün elanlar</li>
+          <li class="hover:opacity-60">Dilerler</li>
+          <li class="hover:opacity-60">Avtokataloq</li>
+          <li class="hover:opacity-60">Moto</li>
+          <li class="hover:opacity-60">Ehtiyat hissələr və aksesuarlar</li>
+          <li class="hover:opacity-60">İcarə</li>
+        </ul>
+        <button class="bg-[#85C01F] p-2 rounded-lg">
+          <i class="fa-solid fa-circle-plus" style="color: #ffffff"></i>
+          <span>Yeni elan</span>
+        </button>
+      </div>
+    </header>
+
+    <section class="px-35 py-10">
+      <div class="cards flex flex-wrap gap-5">
+
+      </div>
+    </section>
+
+
+  </body>
+</html>
