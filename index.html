@@ -24,6 +24,9 @@
       background-color: rgba(0, 0, 0, 0.2);
       border-radius: 3px;
     }
+    :root{
+      --mycolor:#CA1016;
+    }
     </style>
   </head>
 
@@ -31,26 +34,26 @@
     <header class="w-full">
       <div class="flex justify-between px-35 py-2 text-[#8d94ad]">
         <ul class="flex justify-between gap-5">
-          <li class="hover:text-[#CA1016] cursor-pointer">Tap.az</li>
-          <li class="hover:text-[#CA1016] cursor-pointer">Bina.az</li>
-          <li class="hover:text-[#CA1016] cursor-pointer">Boss.az</li>
+          <li class="hover:mycolor cursor-pointer">Tap.az</li>
+          <li class="hover:mycolor cursor-pointer">Bina.az</li>
+          <li class="hover:mycolor cursor-pointer">Boss.az</li>
         </ul>
         <ul class="flex justify-between gap-5">
           <li class="cursor-pointer text-black">
-            Dəstək: <span class="hover:text-[#CA1016]">(012) 526-47-47</span>
+            Dəstək: <span class="hover:mycolor">(012) 526-47-47</span>
           </li>
-          <li class="hover:text-[#CA1016] cursor-pointer">Yardim</li>
-          <li class="hover:text-[#CA1016] cursor-pointer">RU</li>
-          <li class="hover:text-[#CA1016] cursor-pointer">
+          <li class="hover:mycolor cursor-pointer">Yardim</li>
+          <li class="hover:mycolor cursor-pointer">RU</li>
+          <li class="hover:mycolor cursor-pointer">
            <a href="favs.html"> <i class="fa-solid fa-heart"></i> Seçilmişlər</a>
           </li>
-          <li class="hover:text-[#CA1016] cursor-pointer">
+          <li class="hover:mycolor cursor-pointer">
             <i class="fa-solid fa-user"></i>Giriş
           </li>
         </ul>
       </div>
     </header>
-    <header class="bg-[#CA1016]">
+    <header class="bg-mycolor">
       <div class="flex justify-between items-center px-35 py-3 text-[#fff]">
         <ul class="flex justify-between gap-7">
           <li class="uppercase font-bold text-lg"><a href="">turbo.az</a></li>
@@ -93,7 +96,7 @@
           </select>
 
           <div class="relative w-64">
-            <input onchange="selecetModel()"  placeholder="Marka" autocomplete="off" disabled class="custom-selected opacity-50 pointer-events-none bg-gray-100 px-4 py-2 h-[50px] border border-gray-300 rounded-md cursor-pointer outline-0 focus:border-gray-400"> </input>
+            <input id="salam" onchange="selecetModel()"  placeholder="Marka" autocomplete="off" disabled class="custom-selected opacity-50 pointer-events-none bg-gray-100 px-4 py-2 h-[50px] border border-gray-300 rounded-md cursor-pointer outline-0 focus:border-gray-400"> </input>
             <div  class="marka hidden absolute top-1 left-3 text-sm text-[#8d94ad]">Marka</div>
             <div  class="markaAdi hidden absolute top-5 left-3">Acura</div>
             <svg class="openSelIcon  transition-all absolute right-8 top-1/2 transform -translate-y-1/2 w-6 h-6 text-gray-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
@@ -110,10 +113,11 @@
         
       </div>
     </section>
-
-    <section class="px-35 py-10">
-      <div class="cards flex flex-wrap gap-5">
-      
+    
+    <section class="px-35  bg-[#F1F3F7] ">
+      <div class="bg-[#F1F3F7] py-5 uppercase font-semibold border-b-1 border-gray-200">Premium Elanlar</div>
+      <div class="cards flex flex-wrap gap-5 py-7  ">
+   
       </div>
     </section>
   </body>

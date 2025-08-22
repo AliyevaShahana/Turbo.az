@@ -1,2 +1,14 @@
 @import "tailwindcss";
 /* npx @tailwindcss/cli -i ./src/input.css -o ./src/output.css --watch */
+
+@layer utilities {
+  .bg-mycolor {
+    background-color: var(--mycolor);
+  }
+  .mycolor {
+    color: var(--mycolor);
+  }
+    .hover\:mycolor:hover {
+    color: var(--mycolor);
+  }
+}

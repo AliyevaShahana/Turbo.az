@@ -24,6 +24,13 @@
       background-color: rgba(0, 0, 0, 0.2);
       border-radius: 3px;
     }
+    :root{
+      --mycolor:#CA1016;
+    }
+    .fade-out {
+  opacity: 0;
+  transition: opacity 0.5s ease;
+}
     </style>
   </head>
 
@@ -31,29 +38,29 @@
     <header class="w-full">
       <div class="flex justify-between px-35 py-2 text-[#8d94ad]">
         <ul class="flex justify-between gap-5">
-          <li class="hover:text-[#CA1016] cursor-pointer">Tap.az</li>
-          <li class="hover:text-[#CA1016] cursor-pointer">Bina.az</li>
-          <li class="hover:text-[#CA1016] cursor-pointer">Boss.az</li>
+          <li class="hover:mycolor cursor-pointer">Tap.az</li>
+          <li class="hover:mycolor cursor-pointer">Bina.az</li>
+          <li class="hover:mycolor cursor-pointer">Boss.az</li>
         </ul>
         <ul class="flex justify-between gap-5">
           <li class="cursor-pointer text-black">
-            Dəstək: <span class="hover:text-[#CA1016]">(012) 526-47-47</span>
+            Dəstək: <span class="hover:mycolor">(012) 526-47-47</span>
           </li>
-          <li class="hover:text-[#CA1016] cursor-pointer">Yardim</li>
-          <li class="hover:text-[#CA1016] cursor-pointer">RU</li>
-          <li class="hover:text-[#CA1016] cursor-pointer">
+          <li class="hover:mycolor cursor-pointer">Yardim</li>
+          <li class="hover:mycolor cursor-pointer">RU</li>
+          <li class="hover:mycolor cursor-pointer">
            <a href="favs.html"> <i class="fa-solid fa-heart"></i> Seçilmişlər</a>
           </li>
-          <li class="hover:text-[#CA1016] cursor-pointer">
+          <li class="hover:mycolor cursor-pointer">
             <i class="fa-solid fa-user"></i>Giriş
           </li>
         </ul>
       </div>
     </header>
-    <header class="bg-[#CA1016]">
+    <header class="bg-mycolor">
       <div class="flex justify-between items-center px-35 py-3 text-[#fff]">
         <ul class="flex justify-between gap-7">
-          <li class="uppercase font-bold text-lg"><a href="index.html">turbo.az</a></li>
+          <li class="uppercase font-bold text-lg hover:scale-110 transition-all"><a href="index.html">turbo.az</a></li>
           <li class="hover:opacity-60">Bütün elanlar</li>
           <li class="hover:opacity-60">Dilerler</li>
           <li class="hover:opacity-60">Avtokataloq</li>
@@ -68,12 +75,19 @@
       </div>
     </header>
 
-    <section class="px-35 py-10">
-      <div class="cards flex flex-wrap gap-5">
-
+  
+    
+    <section class="px-35  bg-[#F1F3F7] ">
+      <div class="bg-[#F1F3F7] py-5  font-semibold border-b-1 border-gray-200">SEÇİLMİŞ ELANLAR</div>
+      <div class="bookmark-empty hidden">
+          <div class="  p-[60px] flex  flex-col items-center">
+            <img class="py-[40px] w-[160px]" src="https://turbo.azstatic.com/assets/shared/bookmarks/bookmarks-bg-da37770522e510318ac5c34e9532f2c28225f6e90d3a5736176dadd131f973db.svg" alt="">
+            <p class="">Bəyəndiyiniz elanları ürək işarəsinə klik edərək seçilmişlərə əlavə edin.</p>
+          </div>
+      </div>
+      <div class="cards flex flex-wrap gap-5 py-7  ">
+   
       </div>
     </section>
-
-
   </body>
 </html>

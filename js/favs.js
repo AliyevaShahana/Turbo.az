@@ -23,10 +23,23 @@ function getCards() {
         </div>`;
   });
 }
-getCards();
+// favsArr.length !== 0
+//   ? 
+  getCards()
+  // : document.querySelector(".bookmark-empty").classList.remove("hidden");
 
 function deleteFavs(index, elem) {
   favsArr.splice(index, 1);
   localStorage.setItem("favsArr", JSON.stringify(favsArr));
-  elem.parentElement.parentElement.remove();
+  elem.parentElement.parentElement.classList.add("fade-out");
+
+  setTimeout(() => {
+    elem.parentElement.parentElement.remove();
+  }, 500);
+  // favsArr.length === 0
+  //   ? document.querySelector(".bookmark-empty").classList.remove("hidden")
+  //   : true;
 }
+
+
+//DWZ ISLEMIR, FAVS DA IKI ELEMENT QALIR
